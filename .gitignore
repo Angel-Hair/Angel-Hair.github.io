@@ -1,0 +1,18 @@
+# Zola build output
+/public/
+
+# Giallo auto-generated theme files (Zola generates them on build)
+/static/giallo-light.css
+/static/giallo-dark.css
+
+# Temp reference repos (source material for reference only)
+.tmp/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Codewhale / DeepSeek runtime state
+.codewhale/
+.deepseek/
+.reasonix/

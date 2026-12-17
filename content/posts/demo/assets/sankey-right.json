@@ -1,0 +1,46 @@
+{
+  "title": { "text": "Node Align Right in Sankey", "left": "center", "textStyle": { "fontSize": 14 } },
+  "tooltip": { "trigger": "item", "triggerOn": "mousemove" },
+  "series": [{
+    "type": "sankey",
+    "top": 50,
+    "emphasis": { "focus": "adjacency" },
+    "nodeAlign": "right",
+    "layoutIterations": 0,
+    "lineStyle": { "color": "source", "curveness": 0.5 },
+    "data": [
+      { "name": "煤炭" }, { "name": "天然气" }, { "name": "核能" },
+      { "name": "水力" }, { "name": "风能" }, { "name": "太阳能" },
+      { "name": "石油" }, { "name": "生物质转化" },
+      { "name": "火力发电" }, { "name": "电网" },
+      { "name": "区域供暖" }, { "name": "工业" },
+      { "name": "公路运输" }, { "name": "国内航空" },
+      { "name": "居民暖通" }, { "name": "商业暖通" },
+      { "name": "农业" }, { "name": "损耗" }
+    ],
+    "links": [
+      { "source": "煤炭", "target": "火力发电", "value": 75.57 },
+      { "source": "天然气", "target": "火力发电", "value": 151.89 },
+      { "source": "天然气", "target": "工业", "value": 48.58 },
+      { "source": "核能", "target": "火力发电", "value": 839.98 },
+      { "source": "水力", "target": "电网", "value": 6.99 },
+      { "source": "风能", "target": "电网", "value": 289.37 },
+      { "source": "太阳能", "target": "电网", "value": 59.90 },
+      { "source": "石油", "target": "公路运输", "value": 135.84 },
+      { "source": "石油", "target": "国内航空", "value": 14.46 },
+      { "source": "生物质转化", "target": "火力发电", "value": 280.32 },
+      { "source": "火力发电", "target": "电网", "value": 525.53 },
+      { "source": "火力发电", "target": "区域供暖", "value": 79.33 },
+      { "source": "火力发电", "target": "损耗", "value": 787.13 },
+      { "source": "电网", "target": "工业", "value": 342.17 },
+      { "source": "电网", "target": "居民暖通", "value": 113.73 },
+      { "source": "电网", "target": "商业暖通", "value": 40.86 },
+      { "source": "电网", "target": "公路运输", "value": 37.80 },
+      { "source": "电网", "target": "农业", "value": 4.41 },
+      { "source": "电网", "target": "损耗", "value": 56.69 },
+      { "source": "区域供暖", "target": "居民暖通", "value": 46.18 },
+      { "source": "区域供暖", "target": "商业暖通", "value": 22.51 },
+      { "source": "区域供暖", "target": "工业", "value": 10.64 }
+    ]
+  }]
+}

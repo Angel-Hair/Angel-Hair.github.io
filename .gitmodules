@@ -1,0 +1,3 @@
+[submodule "inkmill"]
+	path = themes/inkmill
+	url = https://github.com/Angel-Hair/inkmill.git

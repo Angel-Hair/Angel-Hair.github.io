@@ -1,0 +1,2 @@
+# 统一 LF：Windows 下 git 不再做 CRLF 转换，消除 "LF will be replaced by CRLF" 警告
+* text=auto eol=lf

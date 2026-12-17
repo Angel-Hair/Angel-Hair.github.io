@@ -1,0 +1,84 @@
+# ── 站点 ──────────────────────────────────────────
+base_url = "https://angel-hair.github.io"
+title = "Cat Room"
+description = "绿水青山在，留得个柴烧 _(:зゝ∠)_"
+author = "Angel Hair"
+theme = "inkmill"
+
+# ── 构建 ──────────────────────────────────────────
+compile_sass = true      # 编译 sass → style.css
+generate_feeds = true    # RSS/Atom 订阅
+minify_html = true       # 压缩 HTML
+build_search_index = true # 搜索索引（配合 Fuse.js）
+
+# ── 分类法 ────────────────────────────────────────
+taxonomies = [
+    { name = "categories" },
+    { name = "tags" },
+]
+
+# ── Markdown ──────────────────────────────────────
+[markdown]
+smart_punctuation = true
+render_emoji = false
+bottom_footnotes = true   # 论文式引用：脚注统一渲染到文末列表（GitHub 风格，带回链）
+# 外链行为
+external_links_target_blank = true   # 新窗口打开
+external_links_no_follow = false     # 不加 nofollow
+external_links_no_referrer = false   # 不隐藏 referrer
+
+# 语法高亮（Giallo CSS 双主题切换）
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+style = "class"
+
+# ── 搜索 ──────────────────────────────────────────
+[search]
+index_format = "fuse_javascript"
+
+# ── 站点自定义 ────────────────────────────────────
+[extra]
+avatar = "/images/avatar.jpg"
+favicon = "/favicon.ico"
+
+# 首页
+home_recent_posts = 4    # 最近文章数（0 隐藏）
+
+# 文章页
+post_show_author = true
+post_show_date = true
+post_show_category = true
+
+# KaTeX 数学公式
+katex_enable = true
+
+# 导航栏
+nav_items = [
+    { name = "Posts", url = "/posts" },
+    { name = "Categories", url = "/categories" },
+    { name = "Tags", url = "/tags" },
+    { name = "About", url = "/about" },
+]
+
+# 首页社交链接（内联 SVG 图标：blog / category / qq / github）
+social_links = [
+    { name = "QQ", url = "https://qm.qq.com/cgi-bin/qm/qr?k=tGh4WOWsrRl0p9GTM37tQC3RSMkmdlkR", icon = "qq" },
+    { name = "Github", url = "https://github.com/Angel-Hair", icon = "github" },
+]
+
+# Giscus 评论
+giscus_repo = "Angel-Hair/Angel-Hair.github.io"
+giscus_repo_id = "MDEwOlJlcG9zaXRvcnkxNDUxMzQxMzA="
+giscus_category = "Announcements"
+giscus_category_id = "DIC_kwDOCKaSMs4DBU0m"
+
+# ── SEO / 分享元数据 ──────────────────────────────
+[extra.seo]
+locale = "zh_CN"
+# 分享图回退顺序：page.extra.cover > 正文首图 > 此默认图
+default_image = "/favicon.ico"
+# 站长平台验证 token（留空时不输出对应 meta）
+baidu_verification = ""
+google_verification = ""
+bing_verification = ""
